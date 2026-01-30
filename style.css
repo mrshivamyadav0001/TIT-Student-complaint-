@@ -1,0 +1,108 @@
+body{
+ margin:0;
+ font-family:Segoe UI;
+ background:#eef1f5;
+}
+
+/* HERO */
+.hero{
+ height:300px;
+ background:url("../images/college-bg.jpg") center/cover no-repeat;
+ position:relative;
+}
+
+.overlay{
+ background:rgba(0,0,0,.6);
+ height:100%;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ color:white;
+ animation:slideDown 1s;
+}
+
+@keyframes slideDown{
+ from{opacity:0;transform:translateY(-30px);}
+ to{opacity:1;transform:translateY(0);}
+}
+
+/* GALLERY */
+.gallery{
+ display:flex;
+ justify-content:center;
+ gap:20px;
+ padding:25px;
+ background:#f4f6f9;
+}
+
+.gallery img{
+ width:220px;
+ height:140px;
+ object-fit:cover;
+ border-radius:12px;
+ cursor:pointer;
+ transition:.4s;
+}
+
+.gallery img:hover{
+ transform:scale(1.15);
+ box-shadow:0 15px 30px rgba(0,0,0,.3);
+}
+
+/* UI */
+.card,.container{
+ background:white;
+ width:400px;
+ margin:60px auto;
+ padding:20px;
+ border-radius:10px;
+ box-shadow:0 10px 25px rgba(0,0,0,.1);
+ animation:fade 1s;
+}
+
+.container{width:80%;}
+
+@keyframes fade{
+ from{opacity:0;}
+ to{opacity:1;}
+}
+
+input,textarea,select{
+ width:100%;
+ padding:10px;
+ margin:10px 0;
+}
+
+button{
+ width:100%;
+ padding:10px;
+ background:#283c86;
+ color:white;
+ border:none;
+ border-radius:6px;
+ cursor:pointer;
+}
+
+button:hover{background:#45a247;}
+
+table{
+ width:100%;
+ border-collapse:collapse;
+}
+
+th,td{
+ padding:10px;
+ border-bottom:1px solid #ddd;
+}
+
+.status-Pending{color:orange;}
+.status-Resolved{color:green;}
+
+.logout{
+ display:block;
+ text-align:center;
+ margin-top:20px;
+ color:red;
+ text-decoration:none;
+}

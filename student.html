@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body onload="studentDashboard()">
+
+<header>
+<h1>ABC Institute of Technology</h1>
+<p>Student Complaint Dashboard</p>
+</header>
+
+<div class="container">
+
+<h3>Submit Complaint</h3>
+<textarea id="complaint" placeholder="Write your complaint"></textarea>
+<textarea id="suggestion" placeholder="Write suggestion"></textarea>
+<button onclick="submitComplaint()">Submit</button>
+
+<h3>Your Complaints Status</h3>
+<div id="studentData"></div>
+
+<a class="logout" href="login.html" onclick="logout()">Logout</a>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
